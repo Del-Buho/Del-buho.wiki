@@ -3,5 +3,5 @@ El objetivo del proyecto tiene que ver con el desarrollo y puesta en producción
 Otros objetivos especificos que se deben tomar en cuenta son:
 - Desarrollo y puesta en producción de la aplicación informática para el registro sanitario de empresas y productos alimenticios.
 - Desarrollo y puesta en producción de la aplicación informática para el registro sanitario de empresas y productos pecuarios.
--Desarrollo y puesta en producción de la aplicación informática para el registro fitosanitario de empresas y productos de insumos agrícolas.
+- Desarrollo y puesta en producción de la aplicación informática para el registro fitosanitario de empresas y productos de insumos agrícolas.
 
