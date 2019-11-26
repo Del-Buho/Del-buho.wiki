@@ -1,1 +1,0 @@
-![Captura (1).PNG](Captura (1).PNG)
