@@ -1,1 +1,0 @@
-* Encargado de registro de la empresa SENASAG 
