@@ -9,3 +9,19 @@ Otros objetivos especificos que se deben tomar en cuenta son:
 - Desarrollo y puesta en producción de la aplicación informática para el registro sanitario de empresas y productos pecuarios.
 - Desarrollo y puesta en producción de la aplicación informática para el registro fitosanitario de empresas y productos de insumos agrícolas.
 
+**Requerimientos Generales**
+Back-end
+PHP
+MySQL
+Front-end
+HTML5
+Javascript
+Bootstrap
+
+**Usuarios**
+Existirá el usuario que podrá agregar productos a cierta empresa
+Esta el otro usuario que se espera que sea el jefe para poder ingresar empresas a la DB
+Se tiene al usuario que puede ver que productos y la cantidad que posee una empresa tambien sus caracteristicas
+
+
+
